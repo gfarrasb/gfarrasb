@@ -9,5 +9,5 @@
 - :heart_decoration: Entities I love: [CCCB](https://www.cccb.org/ca), [GreenPeace](https://es.greenpeace.org/ca/)
 - :office: Old collaborations: [Softcatalà](https://www.softcatala.org), [Empresaris per al Solsonès](https://www.empresarissolsones.com/)
 - Sports: bike && swimmer.
-- [Project Euler account](https://projecteuler.net/profile/gfarrasb.png)
+- ![Project Euler account](https://projecteuler.net/profile/gfarrasb.png)
 - ✍️ [Just some ideas here: blog.md](https://github.com/gfarrasb/gfarrasb/blob/main/blog.md)
